@@ -16,13 +16,20 @@
 
 ---
 
+### Experience & Internships
+
+- **Infosys Internship** — *HealthForecast AI (Hospital Readmission Prediction & Patient Risk Intelligence)* · [`View 3D Capstone Branch →`](https://github.com/mailech/HealthForecast-AI/tree/hruday-healthforecast)
+  - Built an interactive **Three.js 3D** clinical platform (`PatientBodyTwin3D`, `HospitalWard3D`, `CohortConstellation3D`, `NeuralNetwork3D`) paired with a **FastAPI + Scikit-learn + SQLite** ML backend, 4-role JWT RBAC, automated test suite (`test_system.py`), and multi-container **Docker Compose** deployment.
+
+---
+
 ### Selected Projects
 
 | Project | Highlights & Engineering Proof | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **[PolicyPass](https://github.com/Hruday1004/PolicyPass)** | B2B compliance quiz & SHA-256 sign-off portal wired to Claude via **MCP** (7 tools), with policy version-drift detection, roster Gap Radar, and audit packs. | `Node.js` `JavaScript` `MCP` `Docker` | [Repo](https://github.com/Hruday1004/PolicyPass) · [Live](https://policypass.onrender.com) |
 | **[ai-helpdesk-agent](https://github.com/Hruday1004/ai-helpdesk-agent)** | RAG-based IT support agent with TF-IDF knowledge retrieval, optional Claude synthesis (deterministic fallback), SLA ticket triage, and scrypt/JWT auth. | `Python` `FastAPI` `Scikit-learn` `SQLite` `Docker` | [Repo](https://github.com/Hruday1004/ai-helpdesk-agent) · [Live](https://ai-helpdesk-agent-oqie.onrender.com) |
-| **[healthforecast-ai](https://github.com/Hruday1004/healthforecast-ai)** | Full-stack hospital readmission risk platform with ML prediction, admissions/billing tracking, staff RBAC, and a patient self-service portal. | `Next.js 14` `TypeScript` `FastAPI` `PostgreSQL` `XGBoost` | [Repo](https://github.com/Hruday1004/healthforecast-ai) |
+| **[healthforecast-ai](https://github.com/Hruday1004/healthforecast-ai)** | Full-stack hospital readmission risk platform with ML prediction, admissions/billing tracking, staff RBAC, and a patient self-service portal (plus the **Three.js 3D** Infosys Capstone). | `Next.js 14` `TypeScript` `FastAPI` `PostgreSQL` `XGBoost` | [Repo](https://github.com/Hruday1004/healthforecast-ai) · [3D Capstone](https://github.com/mailech/HealthForecast-AI/tree/hruday-healthforecast) |
 | **[cloudguard](https://github.com/Hruday1004/cloudguard)** | AWS security posture CLI auditing S3, IAM, EC2/VPC, and CloudTrail — supports live AWS or offline `moto` mock mode with GitHub Actions CI and Markdown reports. | `Python` `AWS` `Moto` `Docker` `GitHub Actions` | [Repo](https://github.com/Hruday1004/cloudguard) |
 | **[soc-malware-analyzer](https://github.com/Hruday1004/soc-malware-analyzer)** | Zero-server, browser-based static malware analyzer with magic-byte spoof detection, Web Crypto hashing, Shannon entropy scoring, and MITRE ATT&CK mapping. | `JavaScript` `HTML5` `Web Crypto API` `MITRE ATT&CK` | [Repo](https://github.com/Hruday1004/soc-malware-analyzer) · [Live](https://hruday1004.github.io/soc-malware-analyzer/) |
 | **[applytrack](https://github.com/Hruday1004/applytrack)** | Full-stack MERN job application tracker with inline status pipeline, search/filters, server-side validation, and 18 Jest/Supertest API tests. | `React 18` `Vite` `Express` `MongoDB` `Jest` | [Repo](https://github.com/Hruday1004/applytrack) |
@@ -60,6 +67,7 @@
       <img src="https://img.shields.io/badge/Next.js%2014-1E293B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js 14"/>
       <img src="https://img.shields.io/badge/Vite-1E293B?style=flat-square&logo=vite&logoColor=A855F7" alt="Vite"/>
       <img src="https://img.shields.io/badge/Tailwind%20CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS"/>
+      <img src="https://img.shields.io/badge/Three.js-1E293B?style=flat-square&logo=threedotjs&logoColor=FFFFFF" alt="Three.js"/>
     </td>
   </tr>
   <tr>
